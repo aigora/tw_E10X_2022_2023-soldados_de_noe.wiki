@@ -35,38 +35,101 @@ Si pulsamos 1 (Buscar dato concreto) tendríamos esto:
 Selecciona una fecha:
 01/2021 
 02/2021 
-02/2021 
-02/2021 
-02/2021 
- Selecciona el tipo de energia que quieres guardar:
-   1. Hidraulica
-   2. Turbinacion bombeo
-   3. Nuclear
-    printf("4. Carbon\n");
-    printf("5. Fuel + Gas\n");
-    printf("6. Motores diesel\n");
-    printf("7. Turbina de gas\n");
-    printf("8. Turbina de vapo\n");
-    printf("9. Ciclo combinado\n");
-    printf("10. Hidroeolica\n");
-    printf("11. Eolica\n");
-    printf("12. Solar fotovoltaica\n");
-    printf("13. Solar termica\n");
-    printf("14. Otran renovables\n");
-    printf("15. Cogeneracion\n");
-    printf("16. Residuos no renovables\n");
-    printf("17. Residuos renovables\n");
-    scanf("%d", &tipo);
+03/2021 
+04/2021 
+05/2021
+06/2021 
+07/2021 
+08/2021 
+09/2021 
+10/2021 
+11/2021 
+12/2021 
+01/2022 
+02/2022 
+03/2022 
+04/2022 
+05/2022
+06/2022 
+07/2022 
+08/2022 
+09/2022 
+10/2022 
+11/2022 
+12/2022 
 
-// Comprobar el tipo de energia
-    while(tipo < 1 || tipo > 17){
-        printf("Seleccion no valida. Seleccione un numero indicado");
-        scanf("%d", &tipo);
-
-    }
-    printf("El dato es: %.4f GWh\n",  E[tipo].x[fecha - 1]);
-
+Selecciona el tipo de energia:
+1. Hidraulica
+2. Turbinacion bombeo
+3. Nuclear
+4. Carbon
+5. Fuel + Gas
+6. Motores diesel
+7. Turbina de gas
+8. Turbina de vapo
+9. Ciclo combinado
+10. Hidroeolica
+11. Eolica
+12. Solar fotovoltaica
+13. Solar termica
+14. Otras renovables
+15. Cogeneracion
+16. Residuos no renovables
+17. Residuos renovables
+   
+El dato es:
 ```
+Si pulsamos 2 (Crear tabla) esto:
+```
+Seleccione que desea ver:
+1- Todos los datos de una fecha
+2- Todas las fechas de un dato
+```
+Si pulsamos 3 (Buscar estadistica):
+```
+Ingrese el índice inicial del intervalo:
+Ingrese el índice final del intervalo:
+
+Estadísticas para el intervalo [ , ]:
+¿Qué estadística deseas calcular?
+        1. Media
+        2. Varianza
+        3. Desviación estándar
+        4. Calcular estadísticas para otro intervalo
+        5. Salir
+        Opción:
+```
+Si pulsamos 4 (Crear fichero):
+```
+Que quieres guardar?
+1. Tipo de energia
+2. Fecha
+
+Introduzca el nombre del nuevo fichero:
+
+Selecciona una fecha:
+```
+Se mostrarían todas las fechas.
+```
+Selecciona el tipo de energia que quieres guardar:
+```
+Se mostrarían todas las energías.
+```
+Los datos se han copiado correctamente al nuevo fichero.
+```
+Si pulsamos 5 (Ordenar valores):
+```
+Seleccione una opcion:
+1- Ordenar una fecha
+2- Ordenar un tipo de dato
+```
+Luego se mostrarían todas las fechas o todos los tipos de energía.
+```
+Seleccione si desea ordenar:
+1- De mayor a menor
+2- De menor a mayor
+```
+Y se mostrarían en pantalla los datos ordenados
 ### Comparación objetivos iniciales y finales.
 
 Analizando el código se puede observar que estos objetivos se cumplen en gran medida. El programa lee los datos de generación de energía de un archivo CSV y los almacena en una estructura de datos llamada "energia".
