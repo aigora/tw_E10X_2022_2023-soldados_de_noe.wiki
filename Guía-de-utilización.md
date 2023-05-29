@@ -2,8 +2,8 @@
 Por pasos.
 Paso 1: Compilar el programa
 - Abre un editor de texto y copia el código del programa en un archivo nuevo.
-- Guarda el archivo con una extensión ".c" 
-Paso 2:
+- Guarda el archivo.
+ Paso 2:
 - Compila el programa.
 - Aparecerá un mensaje de bienvenida y se mostrará el menú principal del programa:
 
