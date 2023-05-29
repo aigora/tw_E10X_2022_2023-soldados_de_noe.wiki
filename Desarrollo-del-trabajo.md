@@ -30,6 +30,43 @@ Bienvenido/a al menu. Elige la opcion que desees:
 5- Ordenar valores
 6- Salir
 ```
+Si pulsamos 1 (Buscar dato concreto) tendríamos esto:
+```
+Selecciona una fecha:
+01/2021 
+02/2021 
+02/2021 
+02/2021 
+02/2021 
+ Selecciona el tipo de energia que quieres guardar:
+   1. Hidraulica
+   2. Turbinacion bombeo
+   3. Nuclear
+    printf("4. Carbon\n");
+    printf("5. Fuel + Gas\n");
+    printf("6. Motores diesel\n");
+    printf("7. Turbina de gas\n");
+    printf("8. Turbina de vapo\n");
+    printf("9. Ciclo combinado\n");
+    printf("10. Hidroeolica\n");
+    printf("11. Eolica\n");
+    printf("12. Solar fotovoltaica\n");
+    printf("13. Solar termica\n");
+    printf("14. Otran renovables\n");
+    printf("15. Cogeneracion\n");
+    printf("16. Residuos no renovables\n");
+    printf("17. Residuos renovables\n");
+    scanf("%d", &tipo);
+
+// Comprobar el tipo de energia
+    while(tipo < 1 || tipo > 17){
+        printf("Seleccion no valida. Seleccione un numero indicado");
+        scanf("%d", &tipo);
+
+    }
+    printf("El dato es: %.4f GWh\n",  E[tipo].x[fecha - 1]);
+
+```
 ### Comparación objetivos iniciales y finales.
 
 Analizando el código se puede observar que estos objetivos se cumplen en gran medida. El programa lee los datos de generación de energía de un archivo CSV y los almacena en una estructura de datos llamada "energia".
