@@ -1,14 +1,14 @@
 El programa utiliza varios ficheros en su implementación:
 
-1. "generacion_por_tecnologias_21_22_puntos.csv": Este es el fichero de entrada que contiene los datos de generación de energía. Se abre en modo lectura ("rt") en la función `leerfichero()` y se cierra al finalizar la lectura.
+1. "generacion_por_tecnologias_21_22_puntos.csv": Este es el fichero de entrada que contiene los datos de generación de energía. Se abre en modo lectura "rt" en la función `leerfichero()` y se cierra al finalizar la lectura.
 
 2. Fichero de salida: El nombre y formato de este fichero se solicita al usuario en la función `crearfichero()`. Se abre en modo escritura y se utiliza para guardar los datos seleccionados por el usuario.
 
 El formato de los ficheros utilizados es el siguiente:
 
-- "generacion_por_tecnologias_21_22_puntos.csv": Es un archivo CSV (valores separados por comas) que contiene los datos de generación de energía. Las primeras líneas contienen información descriptiva y los datos numéricos están organizados en filas y columnas.
+- "generacion_por_tecnologias_21_22_puntos.csv": Es un archivo CSV que contiene los datos de generación de energía. Las primeras líneas contienen información descriptiva y los datos numéricos están organizados en filas y columnas.
 
-El orden de los datos en el fichero "generacion_por_tecnologias_21_22_puntos.csv" es el siguiente:
+En el fichero "generacion_por_tecnologias_21_22_puntos.csv":
 
 1. Las primeras líneas contienen información descriptiva y no se almacenan en las estructuras de datos del programa.
 2. La quinta línea del fichero contiene las fechas en formato "mes/año" separadas por comas. Estas fechas se almacenan en el vector de estructuras E[0].fecha
