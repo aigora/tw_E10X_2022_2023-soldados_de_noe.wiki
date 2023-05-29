@@ -1,4 +1,4 @@
-### Guía de utilización
+
 Por pasos.
 Paso 1: Compilar el programa
 - Abre un editor de texto y copia el código del programa en un archivo nuevo.
