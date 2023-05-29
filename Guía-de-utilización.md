@@ -33,3 +33,6 @@ Ejemplos de uso:
 - Para ordenar los valores, selecciona la opción 5 en el menú. Los valores se ordenarán según el margen que se le indique
 
 - Para salir del programa, selecciona la opción 6 en el menú. El programa finalizará y se cerrará.
+![Captura de pantalla 2023-05-29 221600](https://github.com/aigora/tw_E10X_2022_2023-soldados_de_noe/assets/99480965/60f3952d-594c-45a1-9d89-b056576176ae)
+![Captura de pantalla 2023-05-29 221635](https://github.com/aigora/tw_E10X_2022_2023-soldados_de_noe/assets/99480965/dcb9aae4-0c73-44ab-813c-6858b880a2f8)
+![Captura de pantalla 2023-05-29 221852](https://github.com/aigora/tw_E10X_2022_2023-soldados_de_noe/assets/99480965/7a1d2a05-f594-4583-a6d3-c9ec77b93c1f)
