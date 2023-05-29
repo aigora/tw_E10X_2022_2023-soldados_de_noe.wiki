@@ -1,4 +1,4 @@
-## Propósito y objetivos## 
+## Propósito y objetivos
 
 El propósito del programa es manejar datos de generación de energía almacenados en un archivo CSV y realizar diversas operaciones sobre ellos, como buscar datos concretos, crear tablas, buscar estadísticas, crear ficheros y ordenar valores.
 
