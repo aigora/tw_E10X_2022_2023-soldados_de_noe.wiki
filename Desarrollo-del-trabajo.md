@@ -85,6 +85,8 @@ Seleccione que desea ver:
 1- Todos los datos de una fecha
 2- Todas las fechas de un dato
 ```
+Y se mostraría la tabla pedida.
+
 Si pulsamos 3 (Buscar estadistica):
 ```
 Ingrese el índice inicial del intervalo:
