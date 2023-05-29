@@ -16,8 +16,6 @@ En el fichero "generacion_por_tecnologias_21_22_puntos.csv":
 
 El acceso a los datos contenidos en los ficheros se realiza utilizando la biblioteca estándar de C para manejo de archivos, `stdio.h`. Se utilizan las funciones fopen(), fgets(), fscanf(), fprintf(), fclose() para abrir, leer, escribir y cerrar los ficheros.
 
-En el programa, la función leerfichero() se encarga de abrir el fichero "generacion_por_tecnologias_21_22_puntos.csv", leer los datos y almacenarlos en las estructuras de datos correspondientes.
+Leerfichero() se encarga de abrir el fichero "generacion_por_tecnologias_21_22_puntos.csv", lee los datos que hay dentro y los almacena en las estructuras de datos que le corresponden
 
-La función tabla() muestra los datos en formato de tabla, pero no accede directamente a los ficheros. Utiliza los datos almacenados en las estructuras de datos E[] para mostrar la información.
-
-En resumen, los ficheros utilizados por el programa son el fichero de entrada "generacion_por_tecnologias_21_22_puntos.csv" y el fichero de salida especificado por el usuario. Los datos contenidos en estos ficheros se leen y escriben utilizando las funciones. Los datos se almacenan en estructuras de datos en memoria para su posterior manipulación y visualización.
+En resumen, los ficheros utilizados por el programa son el fichero de entrada "generacion_por_tecnologias_21_22_puntos.csv" y el fichero de salida que especifica el usuario. Los datos contenidos en estos ficheros se leen y escriben utilizando las funciones. Los datos se almacenan en estructuras de datos en memoria para su posterior manipulación y visualización.
