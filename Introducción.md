@@ -1,6 +1,6 @@
 ## Propósito y objetivos## 
 
-# El propósito del programa es manejar datos de generación de energía almacenados en un archivo CSV y realizar diversas operaciones sobre ellos, como buscar datos concretos, crear tablas, buscar estadísticas, crear ficheros y ordenar valores.
+El propósito del programa es manejar datos de generación de energía almacenados en un archivo CSV y realizar diversas operaciones sobre ellos, como buscar datos concretos, crear tablas, buscar estadísticas, crear ficheros y ordenar valores.
 
 El programa utiliza estructuras y funciones para llevar a cabo estas operaciones. La estructura "calendario" se utiliza para almacenar la información de la fecha, incluyendo el mes y el año. La estructura "energía" se utiliza para almacenar los datos de generación de energía, incluyendo el tipo de energía, los valores numéricos y la fecha correspondiente.
 
