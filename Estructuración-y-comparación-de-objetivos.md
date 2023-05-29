@@ -30,7 +30,7 @@ Bienvenido/a al menu. Elige la opcion que desees:
 5- Ordenar valores
 6- Salir
 ```
-##Comparación objetivos iniciales y finales.
+### Comparación objetivos iniciales y finales.
 
 Analizando el código se puede observar que estos objetivos se cumplen en gran medida. El programa lee los datos de generación de energía de un archivo CSV y los almacena en una estructura de datos llamada "energia".
 
